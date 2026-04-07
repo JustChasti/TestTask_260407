@@ -1,0 +1,3 @@
+baseURL = "/"
+locale = 'ru'
+title = 'GreenApi Test Task'
